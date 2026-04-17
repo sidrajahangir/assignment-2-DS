@@ -62,13 +62,13 @@ def remove_duplicates():
 
     return clean
 
-
 def save_csv(final_data):
     with open("data.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(["Product Name", "Price", "Link"])
         writer.writerows(final_data)
     print("Total unique products saved:", len(final_data))
+    # scraping logic added for Daraz products
 def main():
     print("Starting Daraz scraper...")
 
