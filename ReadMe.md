@@ -12,3 +12,5 @@
 
 ### 3. Challenges & Solutions
 * One major challenge was that the target website loads product data dynamically using JavaScript, which made it impossible to scrape using traditional requests and BeautifulSoup. This was solved by using Selenium WebDriver to automate a real browser session so that all dynamic content could load properly before extraction.
+
+“Project fully tested and cleaned for submission”

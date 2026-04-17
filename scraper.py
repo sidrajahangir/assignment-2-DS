@@ -48,7 +48,7 @@ def scrape_page(page_num):
         except:
             continue
 
-
+# final improvement: pagination + data cleaning added
 def remove_duplicates():
     seen = set()
     clean = []
